@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Open-source MCP server for LinkedIn. Give Claude and any MCP-compatible AI agent access to profiles, companies, jobs, and messages.
+Open-source MCP server for LinkedIn. Give any MCP-compatible AI agent access to profiles, companies, jobs, and messages.
 
 [![x-cmd/install — linkedin-mcp-server Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/linkedin-mcp-server.svg?lang=zh)](https://x-cmd.com/install/linkedin-mcp-server)
 
@@ -37,22 +37,22 @@ x install linkedin-mcp-server
 
 ## 流行度
 
-- **Star**: 4,386 · **Fork**: 787 · **开放 issue**: 438 · **贡献者**: 57
+- **Star**: 4,398 · **Fork**: 792 · **开放 issue**: 438 · **贡献者**: 57
 
 ## 累计统计
 
-- **发布数**: 88 · **已合并 PR**: 860 · **开放 PR**: 49 · **已关闭 issue**: 359 · **开放 issue**: 79 · **提交数**: 1671
+- **发布数**: 88 · **已合并 PR**: 860 · **开放 PR**: 50 · **已关闭 issue**: 359 · **开放 issue**: 79 · **提交数**: 1671
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 3 | 98 | 9 | 13 | 9 | 108 |
-| last60d | 2026-10-05 | 6 | 246 | 16 | 42 | 19 | 243 |
-| 90d | 2026-09-05 | 16 | 473 | 20 | 114 | 31 | 500 |
-| last180d | 2026-06-07 | 33 | 622 | 40 | 235 | 72 | 671 |
-| 360d | 2025-12-09 | 82 | 848 | 49 | 328 | 79 | 1171 |
-| last720d | 2024-12-14 | 88 | 860 | 49 | 359 | 79 | 1671 |
+| 30d | 2026-11-05 | 3 | 97 | 9 | 13 | 9 | 108 |
+| last60d | 2026-10-06 | 6 | 235 | 16 | 40 | 19 | 243 |
+| 90d | 2026-09-06 | 16 | 473 | 20 | 114 | 31 | 500 |
+| last180d | 2026-06-08 | 33 | 621 | 41 | 235 | 72 | 671 |
+| 360d | 2025-12-10 | 82 | 848 | 50 | 328 | 79 | 1171 |
+| last720d | 2024-12-15 | 88 | 860 | 50 | 359 | 79 | 1671 |
 
 ## Release 资产
 
@@ -69,4 +69,4 @@ linkedin-mcp-server 的安装元数据由 [x-cmd/install](https://github.com/x-c
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T03:08:03Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T08:20:42Z._
