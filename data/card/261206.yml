@@ -1,0 +1,158 @@
+about:
+  description: "Open-source MCP server for LinkedIn. Give any MCP-compatible AI agent access to profiles, companies, jobs, and messages."
+  license: Apache-2.0
+  homepage: 
+  head: db99149
+  archived: false
+  latestVersion: "v4.32.0"
+  latestRelease: "v4.32.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-06T07:57:03Z
+timeline:
+  created: 2025-04-13
+  lastCommit: 2026-12-05
+  lastVersion: 2026-12-03
+  lastRelease: 2026-12-03
+  lastPrerelease: 
+popularity:
+  star: 4406
+  watcher: 22
+  fork: 793
+  release: 88
+  contributor: 57
+  pullRequest: 1121
+  issue: 438
+language:
+  Python: 11532301
+  HTML: 26278
+  Shell: 6378
+  Dockerfile: 3786
+totalBytes: 11568743
+recent:
+  last30d:
+    since: 2026-11-06
+    release: 3
+    mergedPR: 99
+    openPR: 8
+    closedIssue: 15
+    openIssue: 7
+    commit: 110
+  last60d:
+    since: 2026-10-07
+    release: 6
+    mergedPR: 235
+    openPR: 16
+    closedIssue: 42
+    openIssue: 17
+    commit: 245
+  last90d:
+    since: 2026-09-07
+    release: 16
+    mergedPR: 470
+    openPR: 20
+    closedIssue: 114
+    openIssue: 29
+    commit: 502
+  last180d:
+    since: 2026-06-09
+    release: 32
+    mergedPR: 620
+    openPR: 41
+    closedIssue: 237
+    openIssue: 70
+    commit: 673
+  last360d:
+    since: 2025-12-11
+    release: 82
+    mergedPR: 850
+    openPR: 50
+    closedIssue: 330
+    openIssue: 77
+    commit: 1173
+  last720d:
+    since: 2024-12-16
+    release: 88
+    mergedPR: 862
+    openPR: 50
+    closedIssue: 361
+    openIssue: 77
+    commit: 1673
+total:
+  release: 88
+  mergedPR: 862
+  openPR: 50
+  closedIssue: 361
+  openIssue: 77
+  commit: 1673
+---
+path: /home/runner/.x-repo/github.com/stickerdaniel/linkedin-mcp-server
+collectedAt: 2026-12-06T07:57:07Z
+loc:
+  Python:
+    code: 245690
+    comments: 15267
+    blanks: 38395
+    files: 390
+  Json:
+    code: 16263
+    comments: 0
+    blanks: 0
+    files: 60
+  Toml:
+    code: 218
+    comments: 37
+    blanks: 27
+    files: 3
+  JavaScript:
+    code: 93
+    comments: 0
+    blanks: 11
+    files: 1
+  Html:
+    code: 86
+    comments: 15
+    blanks: 1
+    files: 17
+  Sh:
+    code: 78
+    comments: 61
+    blanks: 18
+    files: 1
+  Dockerfile:
+    code: 31
+    comments: 31
+    blanks: 15
+    files: 1
+  Svg:
+    code: 22
+    comments: 0
+    blanks: 0
+    files: 2
+  Yaml:
+    code: 13
+    comments: 3
+    blanks: 0
+    files: 1
+  Autoconf:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 3847
+    blanks: 1107
+    files: 56
+  Text:
+    code: 0
+    comments: 6
+    blanks: 0
+    files: 1
+total:
+  code: 263364
+  comments: 19364
+  blanks: 39623
+  files: 534
+---
+
+---
