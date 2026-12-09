@@ -37,22 +37,22 @@ Total: **262,494** lines of code across **471** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,424 · **Forks**: 792 · **Open issues**: 439 · **Contributors**: 57
+- **Stars**: 4,435 · **Forks**: 792 · **Open issues**: 442 · **Contributors**: 57
 
 ## Totals (cumulative)
 
-- **Releases**: 88 · **Merged PRs**: 866 · **Open PRs**: 53 · **Closed issues**: 361 · **Open issues**: 78 · **Commits**: 1677
+- **Releases**: 88 · **Merged PRs**: 866 · **Open PRs**: 53 · **Closed issues**: 362 · **Open issues**: 80 · **Commits**: 1677
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 103 | 11 | 15 | 7 | 78 |
-| last60d | 2026-10-09 | 6 | 233 | 19 | 40 | 18 | 187 |
-| 90d | 2026-09-09 | 15 | 473 | 23 | 112 | 30 | 464 |
-| last180d | 2026-06-11 | 30 | 616 | 44 | 235 | 71 | 648 |
-| 360d | 2025-12-13 | 82 | 854 | 53 | 330 | 78 | 1177 |
-| last720d | 2024-12-18 | 88 | 866 | 53 | 361 | 78 | 1677 |
+| 30d | 2026-11-09 | 3 | 98 | 11 | 16 | 9 | 78 |
+| last60d | 2026-10-10 | 6 | 227 | 19 | 41 | 20 | 187 |
+| 90d | 2026-09-10 | 15 | 473 | 23 | 112 | 30 | 464 |
+| last180d | 2026-06-12 | 29 | 615 | 44 | 236 | 73 | 648 |
+| 360d | 2025-12-14 | 82 | 854 | 53 | 331 | 80 | 1177 |
+| last720d | 2024-12-19 | 88 | 866 | 53 | 362 | 80 | 1677 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for linkedin-mcp-server lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:08:38Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:25:59Z._
