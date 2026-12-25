@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1175687,
       "digest": "sha256:d25db23a51b9e8df9dfd1229e344c8bbb2310a5e12b25d04a4df31525706e492",
-      "download_count": 191,
+      "download_count": 217,
       "created_at": "2026-12-18T13:00:00Z",
       "updated_at": "2026-12-18T13:00:01Z",
       "browser_download_url": "https://github.com/stickerdaniel/linkedin-mcp-server/releases/download/v4.33.0/linkedin-mcp-server-v4.33.0.mcpb"
