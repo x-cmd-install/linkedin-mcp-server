@@ -18,7 +18,7 @@ Total: **264,948** lines of code across **472** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 247,152 | 15,380 | 38,551 | 388 |
+| Python | 247,152 | 15,384 | 38,555 | 388 |
 | Json | 17,272 | 0 | 0 | 63 |
 | Toml | 200 | 35 | 24 | 3 |
 | JavaScript | 93 | 0 | 11 | 1 |
@@ -32,27 +32,27 @@ Total: **264,948** lines of code across **472** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v4.33.0` (2026-12-18)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 4,644 · **Forks**: 826 · **Open issues**: 455 · **Contributors**: 58
+- **Stars**: 4,651 · **Forks**: 826 · **Open issues**: 457 · **Contributors**: 59
 
 ## Totals (cumulative)
 
-- **Releases**: 89 · **Merged PRs**: 900 · **Open PRs**: 75 · **Closed issues**: 370 · **Open issues**: 85 · **Commits**: 1711
+- **Releases**: 89 · **Merged PRs**: 902 · **Open PRs**: 73 · **Closed issues**: 371 · **Open issues**: 86 · **Commits**: 1713
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 50 | 31 | 7 | 14 | 40 |
-| last60d | 2026-10-31 | 5 | 158 | 38 | 27 | 20 | 158 |
-| 90d | 2026-10-01 | 8 | 327 | 45 | 49 | 30 | 316 |
-| last180d | 2026-07-03 | 27 | 630 | 64 | 232 | 74 | 658 |
-| 360d | 2026-01-04 | 83 | 870 | 75 | 337 | 84 | 1192 |
-| last720d | 2025-01-09 | 89 | 900 | 75 | 370 | 85 | 1711 |
+| 30d | 2026-12-01 | 2 | 49 | 29 | 8 | 15 | 42 |
+| last60d | 2026-11-01 | 4 | 159 | 36 | 27 | 21 | 160 |
+| 90d | 2026-10-02 | 8 | 320 | 41 | 50 | 31 | 318 |
+| last180d | 2026-07-04 | 27 | 632 | 62 | 233 | 75 | 660 |
+| 360d | 2026-01-05 | 82 | 872 | 73 | 338 | 85 | 1194 |
+| last720d | 2025-01-10 | 89 | 902 | 73 | 371 | 86 | 1713 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for linkedin-mcp-server lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:02:04Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:00:04Z._
