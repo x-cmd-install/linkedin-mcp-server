@@ -14,13 +14,13 @@ x install linkedin-mcp-server
 
 ## Code insight
 
-Total: **264,855** lines of code across **472** files in the top 5 languages.
+Total: **265,396** lines of code across **476** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 247,059 | 15,381 | 38,543 | 388 |
+| Python | 247,599 | 15,387 | 38,643 | 392 |
 | Json | 17,272 | 0 | 0 | 63 |
-| Toml | 200 | 35 | 24 | 3 |
+| Toml | 201 | 35 | 24 | 3 |
 | JavaScript | 93 | 0 | 11 | 1 |
 | Html | 86 | 15 | 1 | 17 |
 
@@ -32,27 +32,27 @@ Total: **264,855** lines of code across **472** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v4.33.1` (2027-01-01)
-- **Last commit**: 2027-01-01
+- **Last commit**: 2027-01-02
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 4,659 · **Forks**: 826 · **Open issues**: 457 · **Contributors**: 59
+- **Stars**: 4,664 · **Forks**: 826 · **Open issues**: 458 · **Contributors**: 59
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 906 · **Open PRs**: 72 · **Closed issues**: 371 · **Open issues**: 86 · **Commits**: 1717
+- **Releases**: 90 · **Merged PRs**: 915 · **Open PRs**: 73 · **Closed issues**: 371 · **Open issues**: 87 · **Commits**: 1726
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 53 | 28 | 7 | 15 | 46 |
-| last60d | 2026-11-02 | 5 | 162 | 35 | 26 | 21 | 164 |
-| 90d | 2026-10-03 | 9 | 318 | 40 | 50 | 31 | 322 |
-| last180d | 2026-07-05 | 28 | 636 | 61 | 233 | 75 | 664 |
-| 360d | 2026-01-06 | 83 | 876 | 72 | 337 | 85 | 1198 |
-| last720d | 2025-01-11 | 90 | 906 | 72 | 371 | 86 | 1717 |
+| 30d | 2026-12-03 | 3 | 53 | 28 | 5 | 16 | 55 |
+| last60d | 2026-11-03 | 5 | 160 | 34 | 23 | 22 | 173 |
+| 90d | 2026-10-04 | 8 | 310 | 41 | 50 | 31 | 331 |
+| last180d | 2026-07-06 | 28 | 644 | 62 | 233 | 76 | 673 |
+| 360d | 2026-01-07 | 83 | 885 | 73 | 337 | 86 | 1207 |
+| last720d | 2025-01-12 | 90 | 915 | 73 | 371 | 87 | 1726 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for linkedin-mcp-server lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:25:16Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:56:29Z._
