@@ -2,104 +2,104 @@ about:
   description: "Open-source MCP server for LinkedIn. Give any MCP-compatible AI agent access to profiles, companies, jobs, and messages."
   license: Apache-2.0
   homepage: 
-  head: 8d2048c
+  head: 05dba16
   archived: false
   latestVersion: "v4.33.1"
   latestRelease: "v4.33.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:25:06Z
+  collectedAt: 2027-01-02T06:56:13Z
 timeline:
   created: 2025-04-13
-  lastCommit: 2027-01-01
+  lastCommit: 2027-01-02
   lastVersion: 2027-01-01
   lastRelease: 2027-01-01
   lastPrerelease: 
 popularity:
-  star: 4659
+  star: 4664
   watcher: 22
   fork: 826
   release: 90
   contributor: 59
-  pullRequest: 1190
-  issue: 457
+  pullRequest: 1211
+  issue: 458
 language:
-  Python: 11620468
+  Python: 11639291
   HTML: 26271
   Shell: 6378
   Dockerfile: 3786
-totalBytes: 11656903
+totalBytes: 11675726
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 3
     mergedPR: 53
     openPR: 28
-    closedIssue: 7
-    openIssue: 15
-    commit: 46
+    closedIssue: 5
+    openIssue: 16
+    commit: 55
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 5
-    mergedPR: 162
-    openPR: 35
-    closedIssue: 26
-    openIssue: 21
-    commit: 164
+    mergedPR: 160
+    openPR: 34
+    closedIssue: 23
+    openIssue: 22
+    commit: 173
   last90d:
-    since: 2026-10-03
-    release: 9
-    mergedPR: 318
-    openPR: 40
+    since: 2026-10-04
+    release: 8
+    mergedPR: 310
+    openPR: 41
     closedIssue: 50
     openIssue: 31
-    commit: 322
+    commit: 331
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 28
-    mergedPR: 636
-    openPR: 61
+    mergedPR: 644
+    openPR: 62
     closedIssue: 233
-    openIssue: 75
-    commit: 664
+    openIssue: 76
+    commit: 673
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 83
-    mergedPR: 876
-    openPR: 72
+    mergedPR: 885
+    openPR: 73
     closedIssue: 337
-    openIssue: 85
-    commit: 1198
-  last720d:
-    since: 2025-01-11
-    release: 90
-    mergedPR: 906
-    openPR: 72
-    closedIssue: 371
     openIssue: 86
-    commit: 1717
+    commit: 1207
+  last720d:
+    since: 2025-01-12
+    release: 90
+    mergedPR: 915
+    openPR: 73
+    closedIssue: 371
+    openIssue: 87
+    commit: 1726
 total:
   release: 90
-  mergedPR: 906
-  openPR: 72
+  mergedPR: 915
+  openPR: 73
   closedIssue: 371
-  openIssue: 86
-  commit: 1717
+  openIssue: 87
+  commit: 1726
 ---
 path: /home/runner/.x-repo/github.com/stickerdaniel/linkedin-mcp-server
-collectedAt: 2027-01-01T07:25:11Z
+collectedAt: 2027-01-02T06:56:19Z
 loc:
   Python:
-    code: 247059
-    comments: 15381
-    blanks: 38543
-    files: 388
+    code: 247599
+    comments: 15387
+    blanks: 38643
+    files: 392
   Json:
     code: 17272
     comments: 0
     blanks: 0
     files: 63
   Toml:
-    code: 200
+    code: 201
     comments: 35
     blanks: 24
     files: 3
@@ -140,20 +140,20 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 3896
-    blanks: 1133
-    files: 54
+    comments: 3863
+    blanks: 1122
+    files: 55
   Text:
     code: 0
     comments: 6
     blanks: 0
     files: 1
 total:
-  code: 265720
-  comments: 19525
-  blanks: 39794
-  files: 533
+  code: 266235
+  comments: 19493
+  blanks: 39879
+  files: 538
 ---
 
 ---
-{"id":506153900,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOYrAVM4eK0us","tag_name":"v4.33.1","target_commitish":"main","name":"v4.33.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-01T04:55:20Z","updated_at":"2027-01-01T05:17:41Z","published_at":"2027-01-01T05:17:41Z","assets":[{"id":981986719,"node_id":"RA_kwDOOYrAVM46h-2f","name":"linkedin-mcp-server-v4.33.1.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":1167170,"digest":"sha256:7ebc789c7a80d663d53ad456ad6de878c8fccbbaa46c2d3b7f0a4e7d8bc51ebb","download_count":4,"created_at":"2027-01-01T05:17:40Z","updated_at":"2027-01-01T05:17:41Z"}],"body":"## Bug Fixes\n\n- Debug logs print error tracebacks, and every traceback masks the proxy credentials. ([#1673](https://github.com/stickerdaniel/linkedin-mcp-server/pull/1673) by @ConnorMoss02)\n- Logs keep error causes, and get_sidebar_profiles puts failed pages in section_errors. ([#1676](https://github.com/stickerdaniel/linkedin-mcp-server/pull/1676) by @stickerdaniel)\n- Connect under More is found on profiles whose posts contain videos. ([#1684](https://github.com/stickerdaniel/linkedin-mcp-server/pull/1684) by @nickdetsy26-creator)\n\n## Install or update\n\n> [!TIP]\n> New here? The [README](https://github.com/stickerdaniel/linkedin-mcp-server#readme) covers setup.\n\n### Update with uvx\n\nClients configured with `mcp-server-linkedin@latest` pick up v4.33.1 on their next start. To pin this release, use `mcp-server-linkedin@4.33.1` instead.\n\n### Update with the MCP Bundle\n\nFor Claude Desktop, download [linkedin-mcp-server-v4.33.1.mcpb](https://github.com/stickerdaniel/linkedin-mcp-server/releases/download/v4.33.1/linkedin-mcp-server-v4.33.1.mcpb) and open it to install or update. Bundles do not update themselves, so repeat this for every release.\n\n### Update the Codex or Claude Code plugin\n\nCodex picks up v4.33.1 of the plugin in the background on its next start. In Claude Code, run this and restart:\n\n```bash\nclaude plugin update linkedin-mcp-server@linkedin-mcp-server\n```\n\n### Update with Docker\n\n```bash\ndocker pull stickerdaniel/linkedin-mcp-server:latest\n```\n\nUse the `4.33.1` tag instead of `latest` to pin this release.\n\n---\n\n**New contributors 🎉** @nickdetsy26-creator\n\n**Full Changelog**: https://github.com/stickerdaniel/linkedin-mcp-server/compare/v4.33.0...v4.33.1\n","mentions_count":3}
+{"id":506153900,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOYrAVM4eK0us","tag_name":"v4.33.1","target_commitish":"main","name":"v4.33.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-01T04:55:20Z","updated_at":"2027-01-01T05:17:41Z","published_at":"2027-01-01T05:17:41Z","assets":[{"id":981986719,"node_id":"RA_kwDOOYrAVM46h-2f","name":"linkedin-mcp-server-v4.33.1.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":1167170,"digest":"sha256:7ebc789c7a80d663d53ad456ad6de878c8fccbbaa46c2d3b7f0a4e7d8bc51ebb","download_count":33,"created_at":"2027-01-01T05:17:40Z","updated_at":"2027-01-01T05:17:41Z"}],"body":"## Bug Fixes\n\n- Debug logs print error tracebacks, and every traceback masks the proxy credentials. ([#1673](https://github.com/stickerdaniel/linkedin-mcp-server/pull/1673) by @ConnorMoss02)\n- Logs keep error causes, and get_sidebar_profiles puts failed pages in section_errors. ([#1676](https://github.com/stickerdaniel/linkedin-mcp-server/pull/1676) by @stickerdaniel)\n- Connect under More is found on profiles whose posts contain videos. ([#1684](https://github.com/stickerdaniel/linkedin-mcp-server/pull/1684) by @nickdetsy26-creator)\n\n## Install or update\n\n> [!TIP]\n> New here? The [README](https://github.com/stickerdaniel/linkedin-mcp-server#readme) covers setup.\n\n### Update with uvx\n\nClients configured with `mcp-server-linkedin@latest` pick up v4.33.1 on their next start. To pin this release, use `mcp-server-linkedin@4.33.1` instead.\n\n### Update with the MCP Bundle\n\nFor Claude Desktop, download [linkedin-mcp-server-v4.33.1.mcpb](https://github.com/stickerdaniel/linkedin-mcp-server/releases/download/v4.33.1/linkedin-mcp-server-v4.33.1.mcpb) and open it to install or update. Bundles do not update themselves, so repeat this for every release.\n\n### Update the Codex or Claude Code plugin\n\nCodex picks up v4.33.1 of the plugin in the background on its next start. In Claude Code, run this and restart:\n\n```bash\nclaude plugin update linkedin-mcp-server@linkedin-mcp-server\n```\n\n### Update with Docker\n\n```bash\ndocker pull stickerdaniel/linkedin-mcp-server:latest\n```\n\nUse the `4.33.1` tag instead of `latest` to pin this release.\n\n---\n\n**New contributors 🎉** @nickdetsy26-creator\n\n**Full Changelog**: https://github.com/stickerdaniel/linkedin-mcp-server/compare/v4.33.0...v4.33.1\n","mentions_count":3}
